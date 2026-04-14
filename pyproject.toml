@@ -1,0 +1,15 @@
+[project]
+name = "compliance-test-repo"
+version = "0.0.1"
+description = "Synthetic non-compliant AI app used to exercise the AlloyCode scanner."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn>=0.25.0",
+    "openai>=1.0.0",
+    "anthropic>=0.20.0",
+    "langchain>=0.1.0",
+    "transformers>=4.38.0",
+    "face_recognition>=1.3.0",
+    "deepface>=0.0.79",
+]

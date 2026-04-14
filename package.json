@@ -1,0 +1,12 @@
+{
+  "name": "compliance-test-frontend-api",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Synthetic Node service exercising AlloyCode multi-language scan paths.",
+  "dependencies": {
+    "express": "^4.19.0",
+    "openai": "^4.30.0",
+    "@anthropic-ai/sdk": "^0.20.0",
+    "@vladmandic/face-api": "^1.7.0"
+  }
+}
